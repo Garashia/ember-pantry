@@ -11,3 +11,9 @@
 - 進行をブラウザのlocalStorageに保存。リセットは右上の↻ボタン。
 
 スマートフォンのタッチ操作、マウス、キーボードに対応。外部依存なし。絵・音はコードによるオリジナル生成。
+
+## 制作について / AI-generated project
+
+本プロジェクトは、Garashia の指示に基づき、ChatGPT（OpenAI）が生成・実装しました。
+
+This project was generated and developed by ChatGPT (OpenAI) following Garashia's directions.
